@@ -1,3 +1,12 @@
+## Suggest when to use `self`?
+
+```rust
+    pub fn contains(self: &BlockDir, hash: &BlockHash) -> io::Result<bool> {
+```
+
+Why not suggesting `&self`?
+
+
 ## Unresolved enum variant, struct, or const
 
 E4019 doesn't tell you how close you are:
